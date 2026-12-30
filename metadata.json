@@ -1,0 +1,6 @@
+{
+  "name": "Firnote",
+  "description": "Design a virtual Christmas tree, share your personal link with friends, and collect secret wrapped gifts and holiday letters to unwrap together.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
